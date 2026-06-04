@@ -1,2 +1,2 @@
 # Bitki-yaprak-hasar-tespit
-none
+Derin Öğrenme ve Evrişimli Sinir Ağları Dersi
